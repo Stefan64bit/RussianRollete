@@ -1,2 +1,8 @@
 # RussianRollete
-Russian Roullete but in Os if you get shot 1 in 6 chance the file gets deleted it can be changed to delete other files like homework
+Russian Roullete win/loses stored in log.txt 
+commands:
+    -remove - deletes log file
+    -play - plays the game
+    -stats - reads stats from file
+    -quit - quit
+    -help - shows the commands
